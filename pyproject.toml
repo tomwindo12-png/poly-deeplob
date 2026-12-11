@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polymarket-deeplob-research"
+version = "0.2.0"
+description = "Selected DeepLOB research model with an offline synthetic CPU demo"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "torch>=2.6,<3"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+polymarket-deeplob = "polymarket_deeplob.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

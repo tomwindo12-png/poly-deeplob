@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please acknowledge this adaptation and the original DeepLOB paper."
+title: "Polymarket DeepLOB: Selected Research Implementation and Evidence"
+type: software
+authors:
+  - name: "Polymarket DeepLOB project contributors"
+version: 0.2.0
+abstract: >-
+  A selected existing DeepLOB-inspired model with masked preprocessing,
+  a small synthetic train/reload/inference demonstration, and aggregate
+  historical and live evaluation evidence. Historical datasets and weights
+  are not distributed.
+references:
+  - type: article
+    title: "DeepLOB: Deep Convolutional Neural Networks for Limit Order Books"
+    authors:
+      - family-names: Zhang
+        given-names: Zihao
+      - family-names: Zohren
+        given-names: Stefan
+      - family-names: Roberts
+        given-names: Stephen
+    journal: "IEEE Transactions on Signal Processing"
+    volume: 67
+    issue: 11
+    year: 2019
+    doi: "10.1109/TSP.2019.2907260"
+    url: "https://arxiv.org/abs/1808.03668"

@@ -1,0 +1,34 @@
+# Environments and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.coverage
+
+# Never publish generated weights, windows or private prediction journals.
+artifacts/
+demo-output/
+datasets/
+checkpoints/
+runs/
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
+*.parquet
+*.jsonl
+*.jsonl.gz
+*.jsonl.zst
+.env
+.env.*
+*.pem
+*.key
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
